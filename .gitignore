@@ -1,0 +1,21 @@
+.DS_Store
+
+# Environment (keep examples tracked)
+.env
+.env.local
+.env.*
+!.env.example
+
+# Build artifacts
+node_modules/
+.svelte-kit/
+dist/
+build/
+
+# Logs and editor cruft
+npm-debug.log*
+pnpm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.vscode/
+.idea/

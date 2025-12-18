@@ -1,0 +1,23 @@
+{
+  "name": "3d-preview",
+  "version": "0.0.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "gcode-preview": "^2.18.0",
+    "nodemailer": "^6.9.14",
+    "three": "^0.159.0"
+  },
+  "devDependencies": {
+    "@sveltejs/adapter-node": "5.0.1",
+    "@sveltejs/kit": "2.4.3",
+    "svelte": "^4.2.12",
+    "svelte-preprocess": "^6.0.3",
+    "vite": "^5.2.10"
+  }
+}
